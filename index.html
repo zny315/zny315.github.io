@@ -243,3 +243,17 @@
     </footer>
   </body>
 </html>
+.publication-label {
+  grid-row: 1 / span 2;
+}
+
+.publication-card + .publication-card {
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+  .publication-label {
+    grid-row: auto;
+  }
+}
