@@ -997,3 +997,22 @@ h3 {
 .project-award span {
   font-size: 1.1rem;
 }
+
+@media (min-width: 761px) {
+  .publication-label {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .publication-card {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .publication-label,
+  .publication-card {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
